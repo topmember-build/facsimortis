@@ -117,3 +117,5 @@ tested here.
 
 The two edits to `theme.css` and `npi.ts` and the one to `.gitignore` were made only to run these tests and were
 undone straight away (`git diff` against the committed files was empty each time).
+
+One unplanted catch, during task S1 (2026-11-25, about 11:46 local): the design token guard fired on a real change and failed 5 of its 39 tests (in `web-ghost-css` and `web-d4c-css`), because the new rule `.fax-view .ghost rect` contained the same selector text, `.ghost rect`, as the existing highlight rule that those tests look up; it was fixed by renaming the new selector to `.fax-view rect[data-word-id]`, with no test changed, and the guard then passed 39 of 39 (S1 session record and commit 7f22f8f).
