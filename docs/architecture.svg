@@ -122,7 +122,7 @@
 <text x="378" y="788" font-family="'IBM Plex Mono','DejaVu Sans Mono',monospace" font-size="13" font-weight="400" fill="#fff3dc" text-anchor="start">proof guard</text>
 <text x="378" y="807" font-family="'IBM Plex Mono','DejaVu Sans Mono',monospace" font-size="13" font-weight="400" fill="#fff3dc" text-anchor="start">repo safety guard</text>
 <text x="378" y="826" font-family="'IBM Plex Mono','DejaVu Sans Mono',monospace" font-size="13" font-weight="400" fill="#fff3dc" text-anchor="start">design token guard</text>
-<text x="378" y="845" font-family="'IBM Plex Mono','DejaVu Sans Mono',monospace" font-size="13" font-weight="400" fill="#fff3dc" text-anchor="start">two caught planted breaks</text>
+<text x="378" y="845" font-family="'IBM Plex Mono','DejaVu Sans Mono',monospace" font-size="13" font-weight="400" fill="#fff3dc" text-anchor="start">caught 2 planted breaks, 1 real</text>
 <rect x="684" y="740" width="280" height="160" fill="#1d1812" stroke="#6fd3c0" stroke-width="2"/>
 <text x="698" y="766" font-family="'DejaVu Sans',sans-serif" font-size="16" font-weight="600" fill="#6fd3c0" text-anchor="start">MCP server</text>
 <text x="698" y="788" font-family="'IBM Plex Mono','DejaVu Sans Mono',monospace" font-size="13" font-weight="400" fill="#fff3dc" text-anchor="start">facsimortis-records</text>
@@ -141,7 +141,7 @@
 <text x="908" y="640" font-family="'IBM Plex Mono','DejaVu Sans Mono',monospace" font-size="12" font-weight="500" fill="#6fd3c0" text-anchor="start">reads</text>
 <polyline points="450,740 450,522" fill="none" stroke="#9a9a9a" stroke-width="2.5" stroke-dasharray="7 5" marker-end="url(#h9a9a9a)"/>
 <text x="458" y="640" font-family="'IBM Plex Mono','DejaVu Sans Mono',monospace" font-size="12" font-weight="500" fill="#9a9a9a" text-anchor="start">proof guard runs it</text>
-<text x="40" y="958" font-family="'IBM Plex Mono','DejaVu Sans Mono',monospace" font-size="12" font-weight="400" fill="#c98a2b" text-anchor="start">Not shown: evaluation code (src/eval), the demo capture tool. Not built: upload, cloud OCR, FHIR export, confidence flag, deskew.</text>
+<text x="40" y="958" font-family="'IBM Plex Mono','DejaVu Sans Mono',monospace" font-size="12" font-weight="400" fill="#c98a2b" text-anchor="start">Not shown: evaluation code (src/eval), the demo capture tool. Not built: upload, cloud OCR, FHIR export, confidence flag, deskew, server-side audit trail, accuracy report, fourth sample fax.</text>
 <text x="1312" y="780" font-family="'IBM Plex Mono','DejaVu Sans Mono',monospace" font-size="12" font-weight="400" fill="#f6a93b" text-anchor="start">amber: data flow</text>
 <text x="1312" y="804" font-family="'IBM Plex Mono','DejaVu Sans Mono',monospace" font-size="12" font-weight="400" fill="#6fd3c0" text-anchor="start">teal: read-only (data, MCP, agent)</text>
 <text x="1312" y="828" font-family="'IBM Plex Mono','DejaVu Sans Mono',monospace" font-size="12" font-weight="400" fill="#ff6a5c" text-anchor="start">coral dashed: sealed answer keys</text>
