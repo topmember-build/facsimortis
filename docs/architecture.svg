@@ -1,0 +1,149 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="980" viewBox="0 0 1600 980">
+<defs><marker id="hf6a93b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#f6a93b"/></marker><marker id="h6fd3c0" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#6fd3c0"/></marker><marker id="hff6a5c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#ff6a5c"/></marker><marker id="hc98a2b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#c98a2b"/></marker><marker id="h9a9a9a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#9a9a9a"/></marker></defs>
+<rect width="1600" height="980" fill="#141414"/>
+<text x="40" y="52" font-family="'DejaVu Sans',sans-serif" font-size="30" font-weight="700" fill="#f6a93b" text-anchor="start">Facsimortis: how a fax becomes a checked record</text>
+<text x="40" y="82" font-family="'IBM Plex Mono','DejaVu Sans Mono',monospace" font-size="14" font-weight="400" fill="#c98a2b" text-anchor="start">No server, no database. The reading is done ahead of time; the site is static files. Every value read from the page points back to its OCR words.</text>
+<rect x="40" y="110" width="770" height="560" fill="#181512" stroke="#5a3f14" stroke-width="2"/>
+<text x="56" y="136" font-family="'DejaVu Sans',sans-serif" font-size="14" font-weight="600" fill="#c98a2b" text-anchor="start">BUILD TIME  (developer machine or CI, never in the browser)</text>
+<rect x="840" y="110" width="720" height="560" fill="#181512" stroke="#5a3f14" stroke-width="2"/>
+<text x="856" y="136" font-family="'DejaVu Sans',sans-serif" font-size="14" font-weight="600" fill="#c98a2b" text-anchor="start">BROWSER  (static site on GitHub Pages, no live calls)</text>
+<rect x="40" y="700" width="1520" height="230" fill="#181512" stroke="#5a3f14" stroke-width="2"/>
+<text x="56" y="726" font-family="'DejaVu Sans',sans-serif" font-size="14" font-weight="600" fill="#c98a2b" text-anchor="start">KIRO LAYER  (how it was built and checked)</text>
+<rect x="64" y="150" width="200" height="92" fill="#1d1812" stroke="#f6a93b" stroke-width="2"/>
+<text x="78" y="176" font-family="'DejaVu Sans',sans-serif" font-size="16" font-weight="600" fill="#f6a93b" text-anchor="start">Fax generator</text>
+<text x="78" y="198" font-family="'IBM Plex Mono','DejaVu Sans Mono',monospace" font-size="13" font-weight="400" fill="#fff3dc" text-anchor="start">seeded, synthetic faxes</text>
+<text x="78" y="217" font-family="'IBM Plex Mono','DejaVu Sans Mono',monospace" font-size="13" font-weight="400" fill="#fff3dc" text-anchor="start">src/generator</text>
+<text x="78" y="236" font-family="'IBM Plex Mono','DejaVu Sans Mono',monospace" font-size="13" font-weight="400" fill="#fff3dc" text-anchor="start">L1 and L2 degradation</text>
+<rect x="300" y="150" width="200" height="92" fill="#1d1812" stroke="#f6a93b" stroke-width="2"/>
+<text x="314" y="176" font-family="'DejaVu Sans',sans-serif" font-size="16" font-weight="600" fill="#f6a93b" text-anchor="start">OCR</text>
+<text x="314" y="198" font-family="'IBM Plex Mono','DejaVu Sans Mono',monospace" font-size="13" font-weight="400" fill="#fff3dc" text-anchor="start">Tesseract.js, local</text>
+<text x="314" y="217" font-family="'IBM Plex Mono','DejaVu Sans Mono',monospace" font-size="13" font-weight="400" fill="#fff3dc" text-anchor="start">words + boxes</text>
+<text x="314" y="236" font-family="'IBM Plex Mono','DejaVu Sans Mono',monospace" font-size="13" font-weight="400" fill="#fff3dc" text-anchor="start">src/ocr</text>
+<rect x="540" y="150" width="250" height="92" fill="#1d1812" stroke="#f6a93b" stroke-width="2"/>
+<text x="554" y="176" font-family="'DejaVu Sans',sans-serif" font-size="16" font-weight="600" fill="#f6a93b" text-anchor="start">Readers</text>
+<text x="554" y="198" font-family="'IBM Plex Mono','DejaVu Sans Mono',monospace" font-size="13" font-weight="400" fill="#fff3dc" text-anchor="start">rules reader</text>
+<text x="554" y="217" font-family="'IBM Plex Mono','DejaVu Sans Mono',monospace" font-size="13" font-weight="400" fill="#fff3dc" text-anchor="start">recorded model answers</text>
+<text x="554" y="236" font-family="'IBM Plex Mono','DejaVu Sans Mono',monospace" font-size="13" font-weight="400" fill="#fff3dc" text-anchor="start">live model: manual run only</text>
+<rect x="540" y="290" width="250" height="92" fill="#1d1812" stroke="#f6a93b" stroke-width="2"/>
+<text x="554" y="316" font-family="'DejaVu Sans',sans-serif" font-size="16" font-weight="600" fill="#f6a93b" text-anchor="start">Central checks</text>
+<text x="554" y="338" font-family="'IBM Plex Mono','DejaVu Sans Mono',monospace" font-size="13" font-weight="400" fill="#fff3dc" text-anchor="start">cited words must equal</text>
+<text x="554" y="357" font-family="'IBM Plex Mono','DejaVu Sans Mono',monospace" font-size="13" font-weight="400" fill="#fff3dc" text-anchor="start">the value exactly</text>
+<text x="554" y="376" font-family="'IBM Plex Mono','DejaVu Sans Mono',monospace" font-size="13" font-weight="400" fill="#fff3dc" text-anchor="start">NPI, birth date, phone</text>
+<rect x="540" y="430" width="250" height="92" fill="#1d1812" stroke="#f6a93b" stroke-width="2"/>
+<text x="554" y="456" font-family="'DejaVu Sans',sans-serif" font-size="16" font-weight="600" fill="#f6a93b" text-anchor="start">Precompute</text>
+<text x="554" y="478" font-family="'IBM Plex Mono','DejaVu Sans Mono',monospace" font-size="13" font-weight="400" fill="#fff3dc" text-anchor="start">npm run precompute</text>
+<text x="554" y="497" font-family="'IBM Plex Mono','DejaVu Sans Mono',monospace" font-size="13" font-weight="400" fill="#fff3dc" text-anchor="start">runs OCR, both readers</text>
+<text x="554" y="516" font-family="'IBM Plex Mono','DejaVu Sans Mono',monospace" font-size="13" font-weight="400" fill="#fff3dc" text-anchor="start">and the checks, offline</text>
+<rect x="64" y="430" width="200" height="92" fill="#1d1812" stroke="#ff6a5c" stroke-width="2" stroke-dasharray="7 5"/>
+<text x="78" y="456" font-family="'DejaVu Sans',sans-serif" font-size="16" font-weight="600" fill="#ff6a5c" text-anchor="start">Answer keys</text>
+<text x="78" y="478" font-family="'IBM Plex Mono','DejaVu Sans Mono',monospace" font-size="13" font-weight="400" fill="#fff3dc" text-anchor="start">*.truth.json files</text>
+<text x="78" y="497" font-family="'IBM Plex Mono','DejaVu Sans Mono',monospace" font-size="13" font-weight="400" fill="#fff3dc" text-anchor="start">read by proof and</text>
+<text x="78" y="516" font-family="'IBM Plex Mono','DejaVu Sans Mono',monospace" font-size="13" font-weight="400" fill="#fff3dc" text-anchor="start">some tests only</text>
+<rect x="300" y="430" width="200" height="92" fill="#1d1812" stroke="#f6a93b" stroke-width="2"/>
+<text x="314" y="456" font-family="'DejaVu Sans',sans-serif" font-size="16" font-weight="600" fill="#f6a93b" text-anchor="start">Gate proof</text>
+<text x="314" y="478" font-family="'IBM Plex Mono','DejaVu Sans Mono',monospace" font-size="13" font-weight="400" fill="#fff3dc" text-anchor="start">npm run proof</text>
+<text x="314" y="497" font-family="'IBM Plex Mono','DejaVu Sans Mono',monospace" font-size="13" font-weight="400" fill="#fff3dc" text-anchor="start">judges the hard gate</text>
+<text x="314" y="516" font-family="'IBM Plex Mono','DejaVu Sans Mono',monospace" font-size="13" font-weight="400" fill="#fff3dc" text-anchor="start">vs the answer keys</text>
+<text x="64" y="556" font-family="'IBM Plex Mono','DejaVu Sans Mono',monospace" font-size="12" font-weight="400" fill="#ff6a5c" text-anchor="start">Sealed: only the proof script and some tests</text>
+<text x="64" y="574" font-family="'IBM Plex Mono','DejaVu Sans Mono',monospace" font-size="12" font-weight="400" fill="#ff6a5c" text-anchor="start">read the answer keys. Readers never receive them.</text>
+<text x="64" y="604" font-family="'IBM Plex Mono','DejaVu Sans Mono',monospace" font-size="12" font-weight="400" fill="#c98a2b" text-anchor="start">Precompute, the site, the MCP server and the</text>
+<text x="64" y="622" font-family="'IBM Plex Mono','DejaVu Sans Mono',monospace" font-size="12" font-weight="400" fill="#c98a2b" text-anchor="start">fax-qa agent are blocked by lint rules, a read</text>
+<text x="64" y="640" font-family="'IBM Plex Mono','DejaVu Sans Mono',monospace" font-size="12" font-weight="400" fill="#c98a2b" text-anchor="start">guard, tests and a deny rule.</text>
+<polyline points="264,196 300,196" fill="none" stroke="#f6a93b" stroke-width="2.5" marker-end="url(#hf6a93b)"/>
+<polyline points="500,196 540,196" fill="none" stroke="#f6a93b" stroke-width="2.5" marker-end="url(#hf6a93b)"/>
+<polyline points="660,242 660,290" fill="none" stroke="#f6a93b" stroke-width="2.5" marker-end="url(#hf6a93b)"/>
+<polyline points="660,382 660,430" fill="none" stroke="#f6a93b" stroke-width="2.5" marker-end="url(#hf6a93b)"/>
+<polyline points="540,340 400,340 400,430" fill="none" stroke="#f6a93b" stroke-width="2.5" marker-end="url(#hf6a93b)"/>
+<text x="408" y="392" font-family="'IBM Plex Mono','DejaVu Sans Mono',monospace" font-size="12" font-weight="500" fill="#f6a93b" text-anchor="start">runs the pipeline</text>
+<polyline points="164,242 164,430" fill="none" stroke="#ff6a5c" stroke-width="2.5" stroke-dasharray="7 5" marker-end="url(#hff6a5c)"/>
+<text x="172" y="340" font-family="'IBM Plex Mono','DejaVu Sans Mono',monospace" font-size="12" font-weight="500" fill="#ff6a5c" text-anchor="start">writes</text>
+<polyline points="264,476 300,476" fill="none" stroke="#ff6a5c" stroke-width="2.5" stroke-dasharray="7 5" marker-end="url(#hff6a5c)"/>
+<rect x="860" y="430" width="220" height="92" fill="#1d1812" stroke="#6fd3c0" stroke-width="2"/>
+<text x="874" y="456" font-family="'DejaVu Sans',sans-serif" font-size="16" font-weight="600" fill="#6fd3c0" text-anchor="start">web/public/samples/</text>
+<text x="874" y="478" font-family="'IBM Plex Mono','DejaVu Sans Mono',monospace" font-size="13" font-weight="400" fill="#fff3dc" text-anchor="start">index.json, &lt;id&gt;.json</text>
+<text x="874" y="497" font-family="'IBM Plex Mono','DejaVu Sans Mono',monospace" font-size="13" font-weight="400" fill="#fff3dc" text-anchor="start">&lt;id&gt;.png, committed</text>
+<text x="874" y="516" font-family="'IBM Plex Mono','DejaVu Sans Mono',monospace" font-size="13" font-weight="400" fill="#fff3dc" text-anchor="start">checked with Zod</text>
+<polyline points="790,476 860,476" fill="none" stroke="#6fd3c0" stroke-width="2.5" marker-end="url(#h6fd3c0)"/>
+<text x="797" y="460" font-family="'IBM Plex Mono','DejaVu Sans Mono',monospace" font-size="12" font-weight="500" fill="#6fd3c0" text-anchor="start">writes</text>
+<rect x="860" y="150" width="200" height="92" fill="#1d1812" stroke="#f6a93b" stroke-width="2"/>
+<text x="874" y="176" font-family="'DejaVu Sans',sans-serif" font-size="16" font-weight="600" fill="#f6a93b" text-anchor="start">Inbox desktop</text>
+<text x="874" y="198" font-family="'IBM Plex Mono','DejaVu Sans Mono',monospace" font-size="13" font-weight="400" fill="#fff3dc" text-anchor="start">boot screen, taskbar</text>
+<text x="874" y="217" font-family="'IBM Plex Mono','DejaVu Sans Mono',monospace" font-size="13" font-weight="400" fill="#fff3dc" text-anchor="start">two faxes, Incoming fax</text>
+<text x="874" y="236" font-family="'IBM Plex Mono','DejaVu Sans Mono',monospace" font-size="13" font-weight="400" fill="#fff3dc" text-anchor="start">adds the third</text>
+<rect x="1100" y="150" width="200" height="92" fill="#1d1812" stroke="#f6a93b" stroke-width="2"/>
+<text x="1114" y="176" font-family="'DejaVu Sans',sans-serif" font-size="16" font-weight="600" fill="#f6a93b" text-anchor="start">Review screen</text>
+<text x="1114" y="198" font-family="'IBM Plex Mono','DejaVu Sans Mono',monospace" font-size="13" font-weight="400" fill="#fff3dc" text-anchor="start">two readers, flags</text>
+<text x="1114" y="217" font-family="'IBM Plex Mono','DejaVu Sans Mono',monospace" font-size="13" font-weight="400" fill="#fff3dc" text-anchor="start">source ghosts + string</text>
+<text x="1114" y="236" font-family="'IBM Plex Mono','DejaVu Sans Mono',monospace" font-size="13" font-weight="400" fill="#fff3dc" text-anchor="start">Edit, Accept anyway</text>
+<rect x="1340" y="150" width="196" height="92" fill="#1d1812" stroke="#f6a93b" stroke-width="2"/>
+<text x="1354" y="176" font-family="'DejaVu Sans',sans-serif" font-size="16" font-weight="600" fill="#f6a93b" text-anchor="start">Review state</text>
+<text x="1354" y="198" font-family="'IBM Plex Mono','DejaVu Sans Mono',monospace" font-size="13" font-weight="400" fill="#fff3dc" text-anchor="start">append-only actions</text>
+<text x="1354" y="217" font-family="'IBM Plex Mono','DejaVu Sans Mono',monospace" font-size="13" font-weight="400" fill="#fff3dc" text-anchor="start">originals never lost</text>
+<rect x="1340" y="290" width="196" height="92" fill="#1d1812" stroke="#f6a93b" stroke-width="2"/>
+<text x="1354" y="316" font-family="'DejaVu Sans',sans-serif" font-size="16" font-weight="600" fill="#f6a93b" text-anchor="start">localStorage v4</text>
+<text x="1354" y="338" font-family="'IBM Plex Mono','DejaVu Sans Mono',monospace" font-size="13" font-weight="400" fill="#fff3dc" text-anchor="start">this browser only</text>
+<text x="1354" y="357" font-family="'IBM Plex Mono','DejaVu Sans Mono',monospace" font-size="13" font-weight="400" fill="#fff3dc" text-anchor="start">one key per fax/reader</text>
+<text x="1354" y="376" font-family="'IBM Plex Mono','DejaVu Sans Mono',monospace" font-size="13" font-weight="400" fill="#fff3dc" text-anchor="start">review and verified</text>
+<rect x="1100" y="290" width="200" height="92" fill="#1d1812" stroke="#f6a93b" stroke-width="2"/>
+<text x="1114" y="316" font-family="'DejaVu Sans',sans-serif" font-size="16" font-weight="600" fill="#f6a93b" text-anchor="start">Verify record</text>
+<text x="1114" y="338" font-family="'IBM Plex Mono','DejaVu Sans Mono',monospace" font-size="13" font-weight="400" fill="#fff3dc" text-anchor="start">enabled when no flag</text>
+<text x="1114" y="357" font-family="'IBM Plex Mono','DejaVu Sans Mono',monospace" font-size="13" font-weight="400" fill="#fff3dc" text-anchor="start">is left unreviewed</text>
+<rect x="1100" y="430" width="200" height="92" fill="#1d1812" stroke="#f6a93b" stroke-width="2"/>
+<text x="1114" y="456" font-family="'DejaVu Sans',sans-serif" font-size="16" font-weight="600" fill="#f6a93b" text-anchor="start">Laid to rest</text>
+<text x="1114" y="478" font-family="'IBM Plex Mono','DejaVu Sans Mono',monospace" font-size="13" font-weight="400" fill="#fff3dc" text-anchor="start">read-only summary</text>
+<text x="1114" y="497" font-family="'IBM Plex Mono','DejaVu Sans Mono',monospace" font-size="13" font-weight="400" fill="#fff3dc" text-anchor="start">title: id, laid to rest</text>
+<rect x="1340" y="430" width="196" height="92" fill="#1d1812" stroke="#f6a93b" stroke-width="2"/>
+<text x="1354" y="456" font-family="'DejaVu Sans',sans-serif" font-size="16" font-weight="600" fill="#f6a93b" text-anchor="start">Download JSON</text>
+<text x="1354" y="478" font-family="'IBM Plex Mono','DejaVu Sans Mono',monospace" font-size="13" font-weight="400" fill="#fff3dc" text-anchor="start">audit record:</text>
+<text x="1354" y="497" font-family="'IBM Plex Mono','DejaVu Sans Mono',monospace" font-size="13" font-weight="400" fill="#fff3dc" text-anchor="start">originals, edits,</text>
+<text x="1354" y="516" font-family="'IBM Plex Mono','DejaVu Sans Mono',monospace" font-size="13" font-weight="400" fill="#fff3dc" text-anchor="start">failed checks</text>
+<polyline points="960,430 960,242" fill="none" stroke="#6fd3c0" stroke-width="2.5" marker-end="url(#h6fd3c0)"/>
+<text x="968" y="340" font-family="'IBM Plex Mono','DejaVu Sans Mono',monospace" font-size="12" font-weight="500" fill="#6fd3c0" text-anchor="start">loads</text>
+<polyline points="1040,430 1040,266 1130,266 1130,242" fill="none" stroke="#6fd3c0" stroke-width="2.5" marker-end="url(#h6fd3c0)"/>
+<polyline points="1300,336 1340,336" fill="none" stroke="#f6a93b" stroke-width="2.5" marker-end="url(#hf6a93b)"/>
+<polyline points="1060,196 1100,196" fill="none" stroke="#f6a93b" stroke-width="2.5" marker-end="url(#hf6a93b)"/>
+<polyline points="1300,196 1340,196" fill="none" stroke="#f6a93b" stroke-width="2.5" marker-end="url(#hf6a93b)"/>
+<polyline points="1438,242 1438,290" fill="none" stroke="#f6a93b" stroke-width="2.5" marker-end="url(#hf6a93b)"/>
+<polyline points="1200,242 1200,290" fill="none" stroke="#f6a93b" stroke-width="2.5" marker-end="url(#hf6a93b)"/>
+<polyline points="1200,382 1200,430" fill="none" stroke="#f6a93b" stroke-width="2.5" marker-end="url(#hf6a93b)"/>
+<polyline points="1300,476 1340,476" fill="none" stroke="#f6a93b" stroke-width="2.5" marker-end="url(#hf6a93b)"/>
+<text x="1010" y="562" font-family="'IBM Plex Mono','DejaVu Sans Mono',monospace" font-size="12" font-weight="400" fill="#c98a2b" text-anchor="start">Boundary: web/src imports only the sample and field schemas</text>
+<text x="1010" y="580" font-family="'IBM Plex Mono','DejaVu Sans Mono',monospace" font-size="12" font-weight="400" fill="#c98a2b" text-anchor="start">and the NPI, birth date, phone validators. A reviewer's edit</text>
+<text x="1010" y="598" font-family="'IBM Plex Mono','DejaVu Sans Mono',monospace" font-size="12" font-weight="400" fill="#c98a2b" text-anchor="start">is re-checked in the browser with those same validators.</text>
+<text x="1010" y="630" font-family="'IBM Plex Mono','DejaVu Sans Mono',monospace" font-size="12" font-weight="400" fill="#c98a2b" text-anchor="start">Confidence is shown on each card but raises no flag.</text>
+<rect x="64" y="740" width="260" height="160" fill="#1d1812" stroke="#f6a93b" stroke-width="2"/>
+<text x="78" y="766" font-family="'DejaVu Sans',sans-serif" font-size="16" font-weight="600" fill="#f6a93b" text-anchor="start">Specs and steering</text>
+<text x="78" y="788" font-family="'IBM Plex Mono','DejaVu Sans Mono',monospace" font-size="13" font-weight="400" fill="#fff3dc" text-anchor="start">requirements, design, tasks</text>
+<text x="78" y="807" font-family="'IBM Plex Mono','DejaVu Sans Mono',monospace" font-size="13" font-weight="400" fill="#fff3dc" text-anchor="start">product, tech, design</text>
+<text x="78" y="826" font-family="'IBM Plex Mono','DejaVu Sans Mono',monospace" font-size="13" font-weight="400" fill="#fff3dc" text-anchor="start">steering files</text>
+<text x="78" y="845" font-family="'IBM Plex Mono','DejaVu Sans Mono',monospace" font-size="13" font-weight="400" fill="#fff3dc" text-anchor="start">status on every requirement</text>
+<rect x="364" y="740" width="280" height="160" fill="#1d1812" stroke="#f6a93b" stroke-width="2"/>
+<text x="378" y="766" font-family="'DejaVu Sans',sans-serif" font-size="16" font-weight="600" fill="#f6a93b" text-anchor="start">Three hooks (on save)</text>
+<text x="378" y="788" font-family="'IBM Plex Mono','DejaVu Sans Mono',monospace" font-size="13" font-weight="400" fill="#fff3dc" text-anchor="start">proof guard</text>
+<text x="378" y="807" font-family="'IBM Plex Mono','DejaVu Sans Mono',monospace" font-size="13" font-weight="400" fill="#fff3dc" text-anchor="start">repo safety guard</text>
+<text x="378" y="826" font-family="'IBM Plex Mono','DejaVu Sans Mono',monospace" font-size="13" font-weight="400" fill="#fff3dc" text-anchor="start">design token guard</text>
+<text x="378" y="845" font-family="'IBM Plex Mono','DejaVu Sans Mono',monospace" font-size="13" font-weight="400" fill="#fff3dc" text-anchor="start">caught 2 planted breaks, 1 real</text>
+<rect x="684" y="740" width="280" height="160" fill="#1d1812" stroke="#6fd3c0" stroke-width="2"/>
+<text x="698" y="766" font-family="'DejaVu Sans',sans-serif" font-size="16" font-weight="600" fill="#6fd3c0" text-anchor="start">MCP server</text>
+<text x="698" y="788" font-family="'IBM Plex Mono','DejaVu Sans Mono',monospace" font-size="13" font-weight="400" fill="#fff3dc" text-anchor="start">facsimortis-records</text>
+<text x="698" y="807" font-family="'IBM Plex Mono','DejaVu Sans Mono',monospace" font-size="13" font-weight="400" fill="#fff3dc" text-anchor="start">5 read-only tools</text>
+<text x="698" y="826" font-family="'IBM Plex Mono','DejaVu Sans Mono',monospace" font-size="13" font-weight="400" fill="#fff3dc" text-anchor="start">reads committed samples only</text>
+<text x="698" y="845" font-family="'IBM Plex Mono','DejaVu Sans Mono',monospace" font-size="13" font-weight="400" fill="#fff3dc" text-anchor="start">no network, writes nothing</text>
+<rect x="1004" y="740" width="280" height="160" fill="#1d1812" stroke="#6fd3c0" stroke-width="2"/>
+<text x="1018" y="766" font-family="'DejaVu Sans',sans-serif" font-size="16" font-weight="600" fill="#6fd3c0" text-anchor="start">fax-qa agent</text>
+<text x="1018" y="788" font-family="'IBM Plex Mono','DejaVu Sans Mono',monospace" font-size="13" font-weight="400" fill="#fff3dc" text-anchor="start">compares both readers</text>
+<text x="1018" y="807" font-family="'IBM Plex Mono','DejaVu Sans Mono',monospace" font-size="13" font-weight="400" fill="#fff3dc" text-anchor="start">reports unflagged risks</text>
+<text x="1018" y="826" font-family="'IBM Plex Mono','DejaVu Sans Mono',monospace" font-size="13" font-weight="400" fill="#fff3dc" text-anchor="start">MCP tools only, no edits</text>
+<text x="1018" y="845" font-family="'IBM Plex Mono','DejaVu Sans Mono',monospace" font-size="13" font-weight="400" fill="#fff3dc" text-anchor="start">fixed one-line refusal</text>
+<polyline points="1004,820 964,820" fill="none" stroke="#6fd3c0" stroke-width="2.5" marker-end="url(#h6fd3c0)"/>
+<text x="968" y="802" font-family="'IBM Plex Mono','DejaVu Sans Mono',monospace" font-size="12" font-weight="500" fill="#6fd3c0" text-anchor="start">calls</text>
+<polyline points="900,740 900,522" fill="none" stroke="#6fd3c0" stroke-width="2.5" marker-end="url(#h6fd3c0)"/>
+<text x="908" y="640" font-family="'IBM Plex Mono','DejaVu Sans Mono',monospace" font-size="12" font-weight="500" fill="#6fd3c0" text-anchor="start">reads</text>
+<polyline points="450,740 450,522" fill="none" stroke="#9a9a9a" stroke-width="2.5" stroke-dasharray="7 5" marker-end="url(#h9a9a9a)"/>
+<text x="458" y="640" font-family="'IBM Plex Mono','DejaVu Sans Mono',monospace" font-size="12" font-weight="500" fill="#9a9a9a" text-anchor="start">proof guard runs it</text>
+<text x="40" y="958" font-family="'IBM Plex Mono','DejaVu Sans Mono',monospace" font-size="12" font-weight="400" fill="#c98a2b" text-anchor="start">Not shown: evaluation code (src/eval), the demo capture tool. Not built: upload, cloud OCR, FHIR export, confidence flag, deskew, server-side audit trail, accuracy report, fourth sample fax.</text>
+<text x="1312" y="780" font-family="'IBM Plex Mono','DejaVu Sans Mono',monospace" font-size="12" font-weight="400" fill="#f6a93b" text-anchor="start">amber: data flow</text>
+<text x="1312" y="804" font-family="'IBM Plex Mono','DejaVu Sans Mono',monospace" font-size="12" font-weight="400" fill="#6fd3c0" text-anchor="start">teal: read-only (data, MCP, agent)</text>
+<text x="1312" y="828" font-family="'IBM Plex Mono','DejaVu Sans Mono',monospace" font-size="12" font-weight="400" fill="#ff6a5c" text-anchor="start">coral dashed: sealed answer keys</text>
+<text x="1312" y="852" font-family="'IBM Plex Mono','DejaVu Sans Mono',monospace" font-size="12" font-weight="400" fill="#9a9a9a" text-anchor="start">grey dashed: hook trigger</text>
+</svg>

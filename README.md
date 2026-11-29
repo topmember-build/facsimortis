@@ -18,6 +18,14 @@ Live demo: https://topmember-build.github.io/facsimortis/ (synthetic data only)
 
 Each requirement's status, and its original text, is in `.kiro/specs/facsimortis/requirements.md`.
 
+## Architecture
+
+There is no server and no database: the faxes are read ahead of time by `npm run precompute`, and the site is static files.
+
+![Architecture: the build-time pipeline, the static site and the Kiro layer](docs/architecture.svg)
+
+A PNG copy is in `docs/architecture.png`, and the facts behind the diagram are listed in `docs/architecture-facts.md`.
+
 ## Requirements
 
 - Node.js 22.22.2 or newer on 22, 24.15.0 or newer on 24, or 26 and up (the site tests use jsdom 31, which needs this)

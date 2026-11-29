@@ -20,7 +20,10 @@
     "precompute": "tsx src/scripts/precompute.ts",
     "dev": "vite --config web/vite.config.ts",
     "build": "vite build --config web/vite.config.ts",
-    "preview": "vite preview --config web/vite.config.ts"
+    "preview": "vite preview --config web/vite.config.ts",
+    "demo:probe": "tsx tools/demo-capture/probe.ts",
+    "demo:check": "tsx tools/demo-capture/check.ts",
+    "demo:capture": "tsx tools/demo-capture/capture.ts"
   },
   "devDependencies": {
     "@eslint/js": "10.0.1",
@@ -38,6 +41,7 @@
     "eslint": "10.14.0",
     "fast-check": "4.10.2",
     "jsdom": "31.0.1",
+    "playwright-core": "1.65.1",
     "pngjs": "7.0.0",
     "tsx": "4.23.15",
     "typescript": "6.0.3",
